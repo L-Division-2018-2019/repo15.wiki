@@ -25,6 +25,30 @@ Different types of paper cutting machines are as follows:
 11. nevonprojects.com
 12. pcbcart.com
 13. techopedia.com
+* The main components that are needed for our project are as follows:
+1. **PCB** :A Printed Circuit Board(PCB) mechanically supports and electrically connects electronic components.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* Citations:
+1. //en.wikipedia.org/wiki/Printed_circuit_board
+
 
 
 
