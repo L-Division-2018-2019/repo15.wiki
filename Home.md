@@ -12,19 +12,19 @@ Different types of paper cutting machines are as follows:
 5. Corner Cutters
 6. Form Cutters
 * Web pages related to our projects are as follows:
-1.you tube
-2.acrylicsindia.com
-3.4pcb.com
-4.instructables.com
-5.printwiki.org
-6.all3dp.com
-7.mechtronics.com
-8.engineersgarage.com
-9.forum.arduino.com
-10.forums.adafruit.com
-11.nevonprojects.com
-12.pcbcart.com
-13.techopedia.com
+1. you tube
+2. acrylicsindia.com
+3. 4pcb.com
+4. instructables.com
+5. printwiki.org
+6. all3dp.com
+7. mechtronics.com
+8. engineersgarage.com
+9. forum.arduino.com
+10. forums.adafruit.com
+11. nevonprojects.com
+12. pcbcart.com
+13. techopedia.com
 
 
 
