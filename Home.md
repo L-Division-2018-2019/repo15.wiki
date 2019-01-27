@@ -25,8 +25,12 @@ Different types of paper cutting machines are as follows:
 11. nevonprojects.com
 12. pcbcart.com
 13. techopedia.com
+14. machine-solution.com
 * The main components that are needed for our project are as follows:
 1. **PCB** :A Printed Circuit Board(PCB) mechanically supports and electrically connects electronic components.
+A basic PCB consists of flat sheet of insulating material,a layer of copper foil,circuit tracks and pads for connections.
+2.**Acrylic sheet**: It is a transparent thermoplastic often used in sheet form as a light weight or shatter-resistant alternative to glass.
+3.**PVC Foam Sheet**: It is a light weight, compressed foam board used extensively in the display and exhibition industry. The material is generally used in short term print or as backing board to exhibition.
 
 
 
@@ -38,16 +42,6 @@ Different types of paper cutting machines are as follows:
 
 
 
-
-
-
-
-
-
-
-
-* Citations:
-1. //en.wikipedia.org/wiki/Printed_circuit_board
 
 
 
