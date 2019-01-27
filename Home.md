@@ -22,6 +22,12 @@ Different types of paper cutting machines are as follows:
 8.engineersgarage.com
 9.forum.arduino.com
 10.forums.adafruit.com
+11.nevonprojects.com
+12.pcbcart.com
+13.techopedia.com
+
+
+
 
 
 
