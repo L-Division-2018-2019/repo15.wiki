@@ -37,11 +37,17 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
                                         table[1]
 
 ![1](https://images.yswcdn.com/-8721609321732783807-ql-80/550/357/ay/yhst-57587333958251/rotatrim-m42-rotary-paper-trimmer-42-1.gif)
-       **** ROTARY PAPER CUTTER[1]****
+               **** ROTARY PAPER CUTTER[1]****
 ![2](https://images-na.ssl-images-amazon.com/images/G/01/aplusautomation/vendorimages/08706def-f40a-4496-ba48-726d486a9b26.jpg._CB327443587_.jpg)
-       ****GUILLOTINE PAPER CUTTER[2]****
-
-
+               ****GUILLOTINE PAPER CUTTER[2]****
+![3](https://images-na.ssl-images-amazon.com/images/I/41ediSc0c2L.jpg)
+                  **** STACK PAPER CUTTERS****
+![4](https://media.mybinding.com/media/catalog/product/cache/1/image/500x500/9df78eab33525d08d6e5fb8d27136e95/c/h/challenge-titan-230-paper-cutter-image-1.1520249405.jpg)
+                                   ****HYDRAULIC PAPER CUTTERS****
+![5](https://www.qcmcorp.com/images/1200E.jpg)
+                                     **** FORM PAPER CUTTERS****
+![6](http://papercuttershop.com/item-31389.jpg)
+                                         ****CORNER CUTTERS****
 
 
 
