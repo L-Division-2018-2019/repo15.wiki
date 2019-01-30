@@ -37,14 +37,6 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
                                         table[1]
 
 *                                  * * TABLE 1 INFORMATION COLLECTED BY VARIOUS SOURCES**
-<TABLE  BORDER="5">
-   <TR>
-      <TH COLSPAN="2">
-         <H3><BR>TABLE TITLE</H3>
-      </TH>
-   </TR>
-      <TH>Column A</TH>
-      <TH>Column B</TH>
 
 
 
