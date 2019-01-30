@@ -36,7 +36,9 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
 7. **Roller**:the type of roller which will set the paper in a correct position for further purpose 
                                         table[1]
 
+![1](https://images.yswcdn.com/-8721609321732783807-ql-80/550/357/ay/yhst-57587333958251/rotatrim-m42-rotary-paper-trimmer-42-1.gif)
 
+ ROTARY PAPER CUTTER[1]
 
 
 
