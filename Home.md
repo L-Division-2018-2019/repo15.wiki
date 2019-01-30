@@ -42,7 +42,7 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
                ****GUILLOTINE PAPER CUTTER[2]****
 ![3](https://images-na.ssl-images-amazon.com/images/I/41ediSc0c2L.jpg)
                   **** STACK PAPER CUTTERS****
-![4](https://media.mybinding.com/media/catalog/product/cache/1/image/500x500/9df78eab33525d08d6e5fb8d27136e95/c/h/challenge-titan-230-paper-cutter-image-1.1520249405.jpg)
+![4]https://media.mybinding.com/media/catalog/product/cache/1/image/500x500/9df78eab33525d08d6e5fb8d27136e95/c/h/challenge-titan-230-paper-cutter-image-1.1520249405.jpg)
                                    ****HYDRAULIC PAPER CUTTERS****
 ![5](https://www.qcmcorp.com/images/1200E.jpg)
                                      **** FORM PAPER CUTTERS****
