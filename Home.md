@@ -36,23 +36,7 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
 7. **Roller**:the type of roller which will set the paper in a correct position for further purpose 
                                         table[1]
 
-![1](https://images.yswcdn.com/-8721609321732783807-ql-80/550/357/ay/yhst-57587333958251/rotatrim-m42-rotary-paper-trimmer-42-1.gif)
-**** ROTARY PAPER CUTTER[1]****
-![2](https://images-na.ssl-images-amazon.com/images/G/01/aplusautomation/vendorimages/08706def-f40a-4496-ba48-726d486a9b26.jpg._CB327443587_.jpg)
-               ****GUILLOTINE PAPER CUTTER[2]****
-![3](https://images-na.ssl-images-amazon.com/images/I/41ediSc0c2L.jpg)
-                  **** STACK PAPER CUTTERS****
-![4]https://media.mybinding.com/media/catalog/product/cache/1/image/500x500/9df78eab33525d08d6e5fb8d27136e95/c/h/challenge-titan-230-paper-cutter-image-1.1520249405.jpg)
-                                   ****HYDRAULIC PAPER CUTTERS****
-![5](https://www.qcmcorp.com/images/1200E.jpg)
-                                     **** FORM PAPER CUTTERS****
-![6](http://papercuttershop.com/item-31389.jpg)
-                                         ****CORNER CUTTERS****
-
-
-
-![By geneva mechanism](https://www.google.co.in/url?sa=i&source=images&cd=&ved=2ahUKEwiCncbx4I_gAhUHXCsKHbdIAzYQjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dr3qf05HkfT8&psig=AOvVaw3ytwB03VdaVgthK3v3OQ4I&ust=1548740143984733)
- 
+*                                  * * TABLE 1 INFORMATION COLLECTED BY VARIOUS SOURCES**
 
 
 
@@ -67,6 +51,35 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
 
 
 
+* Nowadays, there is a lot of competition in the Market. So there is need of developing a new method or process for effective manufacturing.That process should fulfill the requirement about accuracy Productivity.
+One such process is ****Geneva Mechanism****
+![1](https://www.kitsguru.com/image/data/mechanical/LGME037/paper%20cutter.JPG)
+        ****GENEVA MECHANISM****
+The Geneva drive is a gear mechanism that translates a continuous rotation movement into intermittent rotary motion.The Geneva drive is also called a "Maltese cross mechanism" due to the visual resemblance when the rotating wheel has four spokes, since they can be made small, and are able to withstand substantial mechanical stress.[2]
+
+Another Process is ****Lever Crank Mechanism****
+
+![3](https://i.pinimg.com/originals/cb/3c/29/cb3c298fe911706d8de30b37e1c6b420.jpg)
+
+            ****LEVER CRANK MECHANISM****
+ The paper cutting is done by crank and lever mechanism. After cutting, the spring connected to the cutter will bring the cutter back to its original position. The main purpose of this machine is to reduce time for marking the papers. Hence, this machine is working fully based on timing.
+* 
+
+
+
+
+
+
+
+
+
+
+
+******CITATIONS******
+[1] (https://www.kitsguru.com/image/data/mechanical/LGME037/paper%20cutter.JPG)
+[2] https://en.wikipedia.org/wiki/Geneva_drive#Kinematics
+[3] (https://i.pinimg.com/originals/cb/3c/29/cb3c298fe911706d8de30b37e1c6b420.jpg)
+[4] https://5.imimg.com/data5/LJ/KK/MY-15784574/automatic-paper-cutting-machine-500x500.jpg
 
 
 
