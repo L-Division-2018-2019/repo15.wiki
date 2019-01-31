@@ -38,12 +38,37 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
 
 *                                  * * TABLE 1 INFORMATION COLLECTED BY VARIOUS SOURCES**
 
-|## Sl.NO|## Components of parts used|## Mechanism/working principle|## Link for more information|
-|-----|-------------------------|-------------|-----------------------|
-|1||||
-|2||||     
-|3||||
-|4||||
+
+      <table>
+         <tr>
+            <th>Components or Parts used</th>
+            <th>         Mechanism/working Principle Identified</th>
+            <th>Links</th>
+         </tr>
+         <tr>
+            <td>Arduino Mega</td>
+            <td>The Arduino Mega is a microcontroller board ). It contains everything needed to support the microcontroller</td>
+            <td>www.digikey.in</td>
+         </tr>
+         <tr>
+            <td> Motor Driving  </td>
+            <td>It is a typical Motor driver or Motor Driver IC which allows DC motor to drive on either direction,it can drive small and quiet big motors as well.</td>
+            <td>www.rakeshmondal.info<td/>
+         </tr>
+         <tr>
+         <td>IC Sensor</td>
+         <td>An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object.</td>
+         <td>www.elprocus.com</td>
+         </tr>
+         <tr>
+         <td>Ultrasonic sensor</td>
+         <td>Ultrasonic Sensors measure the distance to the target by measuring the time between the emission and reception.</td>
+         <td>www.keyence.com</td>
+         </tr>
+
+      </table>
+
+
 * Nowadays, there is a lot of competition in the Market. So there is need of developing a new method or process for effective manufacturing.That process should fulfill the requirement about accuracy Productivity.
 One such process is ****Geneva Mechanism****
 ![1](https://www.kitsguru.com/image/data/mechanical/LGME037/paper%20cutter.JPG)
@@ -56,7 +81,8 @@ Another Process is ****Lever Crank Mechanism****
 
             ****LEVER CRANK MECHANISM****
  The paper cutting is done by crank and lever mechanism. After cutting, the spring connected to the cutter will bring the cutter back to its original position. The main purpose of this machine is to reduce time for marking the papers. Hence, this machine is working fully based on timing.
-* 
+* OBSERVATIONS:
+[1]**INDUSTRIAL PAPER CUTTING MACHINE**
 
 
 
@@ -79,6 +105,7 @@ Another Process is ****Lever Crank Mechanism****
 [2] **CONSTRAINTS**: The machine should cut maximum of ten papers at a time.
 [3] **FUNCTIONS**:It should read the data of cutting paper such as number of papers,size etc
 **"To design an interactive paper cutting machine which cuts the maximum of ten papers at a time by taking all the desired conditions of the required paper/papers."**
+
 
 
 
