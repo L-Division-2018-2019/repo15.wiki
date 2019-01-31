@@ -40,9 +40,10 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
 
 |## Sl.NO|## Components of parts used|## Mechanism/working principle|## Link for more information|
 |-----|-------------------------|-------------|-----------------------|
-
-     
-
+|1||||
+|2||||     
+|3||||
+|4||||
 * Nowadays, there is a lot of competition in the Market. So there is need of developing a new method or process for effective manufacturing.That process should fulfill the requirement about accuracy Productivity.
 One such process is ****Geneva Mechanism****
 ![1](https://www.kitsguru.com/image/data/mechanical/LGME037/paper%20cutter.JPG)
