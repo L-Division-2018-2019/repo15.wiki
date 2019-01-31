@@ -105,7 +105,7 @@ Another Process is ****Lever Crank Mechanism****
 [3] **FUNCTIONS**:It should read the data of cutting paper such as number of papers,size etc
 **"To design an interactive paper cutting machine which cuts the maximum of ten papers at a time by taking all the desired conditions of the required paper/papers."**
 
-|Sl.NO| Components of parts used|Mechanism/working principle|Link for more information|
+|Sl.NO|##  Components of parts used|## Mechanism/working principle|## Link for more information|
 |-----|-------------------------|-------------|-----------------------|
 
 
