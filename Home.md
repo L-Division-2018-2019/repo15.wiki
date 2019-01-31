@@ -99,7 +99,11 @@ Another Process is ****Lever Crank Mechanism****
 [3] (https://i.pinimg.com/originals/cb/3c/29/cb3c298fe911706d8de30b37e1c6b420.jpg)
 [4] https://5.imimg.com/data5/LJ/KK/MY-15784574/automatic-paper-cutting-machine-500x500.jpg
 
-
+****PROBLEM DEFINITION****
+[1] **OBJECTIVE**: The main goal of our project is to cut the papers.
+[2] **CONSTRAINTS**: The machine should cut maximum of ten papers at a time.
+[3] **FUNCTIONS**:It should read the data of cutting paper such as number of papers,size etc
+**"To design an interactive paper cutting machine which cuts the maximum of ten papers at a time by taking all the desired conditions of the required paper/papers."**
 
 
 
