@@ -6,3 +6,24 @@
 * **Users**- Artists, Interior designers,manufactures.
 
 ### Need statement by the client
+### Client's major concerns
+Sl.no| Objective
+-----|----------
+1.| Ease of usage
+2.| Variety in designs
+3.| Precision
+4.| Safety
+
+## Pair wise comparison chart(PCC)
+Objectives|Ease of usage|Variety in design|Precision|Safety|Score
+----------|-------------|-----------|---------|--------------|-----
+**Ease of usage**|****|0|0|1|1
+**Variety in design**|0|****|0|0|0
+**Precision**|1|0|****|1|2
+**Safety**|1|1|1|****|3
+
+### Rank wise objective list
+1. Safety
+2. Precision
+3. Ease of usage
+4. Variety in design
