@@ -39,35 +39,15 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
 *                                  * * TABLE 1 INFORMATION COLLECTED BY VARIOUS SOURCES**
 
 
-      <table>
-         <tr>
-            <th>Components or Parts used</th>
-            <th>         Mechanism/working Principle Identified</th>
-            <th>Links</th>
-         </tr>
-         <tr>
-            <td>Arduino Mega</td>
-            <td>The Arduino Mega is a microcontroller board ). It contains everything needed to support the microcontroller</td>
-            <td>www.digikey.in</td>
-         </tr>
-         <tr>
-            <td> Motor Driving  </td>
-            <td>It is a typical Motor driver or Motor Driver IC which allows DC motor to drive on either direction,it can drive small and quiet big motors as well.</td>
-            <td>www.rakeshmondal.info<td/>
-         </tr>
-         <tr>
-         <td>IC Sensor</td>
-         <td>An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object.</td>
-         <td>www.elprocus.com</td>
-         </tr>
-         <tr>
-         <td>Ultrasonic sensor</td>
-         <td>Ultrasonic Sensors measure the distance to the target by measuring the time between the emission and reception.</td>
-         <td>www.keyence.com</td>
-         </tr>
-
-      </table>
-
+|Sl.NO| Components of parts used|Mechanism/working principle|Link for more information|
+|-----|-------------------|---------------|---------------------------|
+| 1   | Stepper motor| Rotates the cylindrical object in steps |https://youtu.be/eyqwLiowZiU
+| 2   | Breadboard| Gives an easy circuiting way|https://youtu.be/k9jcHB9tWko
+| 3   | Ball bearing| Reduces friction,helps in rotation|https://youtu.be/RihQOUNsN9c
+| 4   | Arduino Mega 2560|It is the microprocessor,graphics processing unit|https://youtu.be/fWfhj0s5cqs
+| 5   | USB Cable| Used for connections|https://youtu.be/k7ts3ssKVdQ https://youtu.be/GMck43vslcU
+| 6   | Arduino IDE|...|...|https://youtu.be/nbD_V4QtNvY
+| 7   | toyserver|rotates continously when current is passed|www.learn.sparkfun.com
 
 * Nowadays, there is a lot of competition in the Market. So there is need of developing a new method or process for effective manufacturing.That process should fulfill the requirement about accuracy Productivity.
 One such process is ****Geneva Mechanism****
