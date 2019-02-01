@@ -27,3 +27,17 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 2. Precision
 3. Ease of usage
 4. Variety in design
+
+## Definition v.1.1
+
+### constraints 
+* Time limit- 3 months from now
+* Budget limit- below Rs.3000
+* Size- must not occupy area more than 1 sq.ft.
+* Battery- 12 Volts
+## Definition v.1.2
+
+### Functions
+*  
+* 
+*
