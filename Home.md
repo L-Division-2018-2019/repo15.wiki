@@ -77,7 +77,7 @@ The Geneva drive is a gear mechanism that translates a continuous rotation movem
 
 Another Process is ****Lever Crank Mechanism****
 
-![3](https://i.pinimg.com/originals/cb/3c/29/cb3c298fe911706d8de30b37e1c6b420.jpg)
+![](https://nevonprojects.com/wp-content/uploads/2017/03/Automatic-Paper-Cutting-Using-Geneva-Mechanism.png)
 
             ****LEVER CRANK MECHANISM****
  The paper cutting is done by crank and lever mechanism. After cutting, the spring connected to the cutter will bring the cutter back to its original position. The main purpose of this machine is to reduce time for marking the papers. Hence, this machine is working fully based on timing.
@@ -105,7 +105,7 @@ Another Process is ****Lever Crank Mechanism****
                          
                                [4] ******MAGNETIC PAPER CUTTER******(It costs RS.900)
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTshQAEd17Wn3MmEyzLY73JcFvc_BJe8jeGYgP3KOLqpI1k9QMr3Q)
+![](http://freshmedia.info/wp-content/uploads/2018/11/portable-paper-cutter-portable-paper-cutting-machine-paper-cutter-paper-trimmer-handmade-slitter-portable-paper-cutter-scrapbooking-portable-guillotine-paper-cutter.jpg)
                               
                                [5] ******PORTABLE PAPER CUTTERS******(It costs Rs.400)
 
