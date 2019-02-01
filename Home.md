@@ -28,7 +28,8 @@ Different types of paper cutting machines are as follows:
 14. machine-solution.com
 * The main components that are needed for our project are as follows:
 1. **PCB** :A Printed Circuit Board(PCB) mechanically supports and electrically connects electronic components.
-A basic PCB consists of flat sheet of insulating material,a layer of copper foil,circuit tracks and pads for connections. 2. **Acrylic sheet**: It is a transparent thermoplastic often used in sheet form as a light weight or shatter-resistant alternative to glass. 
+A basic PCB consists of flat sheet of insulating material,a layer of copper foil,circuit tracks and pads for connections. 
+ 2. **Acrylic sheet**: It is a transparent thermoplastic often used in sheet form as a light weight or shatter-resistant alternative to glass. 
 3. **PVC Foam Sheet**: It is a light weight, compressed foam board used extensively in the display and exhibition industry. The material is generally used in short term print or as backing board to exhibition.
 4. **Arduino board**:It is an open source electronic platform based on easy to use hard ware and software and are able to read inputs-light on a sensor a finger on a button and turn it into a output, activating a motor, turning on an LED publishing something online,and by sending a set of instructions to the micro controller on the board, so basically it works an a c programming language and its process.(www.arduino.cc/en/guide)
 5. **Motor with slider**:The motor we use here is with a slider which when connected to electric source which will help to cut the paper when given commend in a specific order.
