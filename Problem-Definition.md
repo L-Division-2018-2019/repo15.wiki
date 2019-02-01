@@ -11,6 +11,14 @@
 Sl.no|Questions such as|Achievement
 -----|---------------------|-----------------
 
+
+
+## Literature survey
+Sl.no|Observations from Lit. survey|Requirements
+-----|-----------------------------|------------
+1.|Based on the size and weight of the machine|The paper cutting machine must be portable
+2.|based on the no.of paper it can cut|The machine should cut maximum of 5 paper at a time
+3.|Based on the cost of machine|The cost of the machine should not exceed 3000 Rs
 ### Client's major concerns
 Sl.no| Objective
 -----|----------
