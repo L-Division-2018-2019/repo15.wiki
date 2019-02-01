@@ -6,6 +6,11 @@
 * **Users**- Artists, Interior designers,manufactures.
 
 ### Need statement by the client
+
+## Enquiry with the client
+Sl.no|Questions such as|Achievement
+-----|-----------------|-----------
+
 ### Client's major concerns
 Sl.no| Objective
 -----|----------
@@ -41,3 +46,8 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 *  
 * 
 *
+
+## Definition v.1.3
+
+
+# Problem Definition
