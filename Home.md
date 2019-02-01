@@ -82,11 +82,34 @@ Another Process is ****Lever Crank Mechanism****
             ****LEVER CRANK MECHANISM****
  The paper cutting is done by crank and lever mechanism. After cutting, the spring connected to the cutter will bring the cutter back to its original position. The main purpose of this machine is to reduce time for marking the papers. Hence, this machine is working fully based on timing.
 * OBSERVATIONS:
-[1]**INDUSTRIAL PAPER CUTTING MACHINE**
 
 
 
 
+![](http://img.weiku.com/IMG_1/0000/059/373Jumbo-Reel-Paper.jpg)
+
+                                 [1] ******INDUSTRIAL PAPER CUTTING MACHINE******(It costs around Rs.1,00,000)
+
+
+
+![](https://i.ytimg.com/vi/O6y3RNKD-5w/maxresdefault.jpg)
+
+                               [2] ******PAPER CUTTING MACHINE IN OFFICES******(It costs about Rs.95,000)
+
+
+![](https://images-na.ssl-images-amazon.com/images/I/71hxT4CH1KL._SX355_.jpg)
+
+                               [3] ******GOLD LEAF A4 PAPER CUTTER******(It costs Rs.1000)
+
+
+![](https://images-na.ssl-images-amazon.com/images/I/81kYJlV9qGL._SY679_.jpg)
+                         
+                               [4] ******MAGNETIC PAPER CUTTER******(It costs RS.900)
+
+
+![](http://www2.fiskars.com/var/fiskars_amer/storage/images/frontpage2/products/crafting-and-sewing/paper-trimmers/portable-rotary-paper-trimmer-12/600599-14-eng-US/Portable-Rotary-Paper-Trimmer-12.jpg)
+                              
+                               [5] ******PORTABLE PAPER CUTTERS******(It costs Rs.400)
 
 
 
