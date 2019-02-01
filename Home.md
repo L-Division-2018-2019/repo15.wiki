@@ -97,17 +97,15 @@ Another Process is ****Lever Crank Mechanism****
                                [2] ******PAPER CUTTING MACHINE IN OFFICES******(It costs about Rs.95,000)
 
 
-![](https://images-na.ssl-images-amazon.com/images/I/71hxT4CH1KL._SX355_.jpg)
+![](https://rukminim1.flixcart.com/image/612/612/jmqmpow0/paper-cutter/t/4/u/guillotine-12-inch-a4-size-guillotine-paper-cutter-loggas-original-imaf9ht8qcfdkvty.jpeg?q=70)
 
                                [3] ******GOLD LEAF A4 PAPER CUTTER******(It costs Rs.1000)
 
-
-![](https://images-na.ssl-images-amazon.com/images/I/81kYJlV9qGL._SY679_.jpg)
+![](https://qa.pricenacdn.com/files/images/products/original/47/Full-Metal-Base-with-Magnetic-Paper-Guide-Sword-A4-Size-Paper-Cutter-Trimmer-OS-EQ010-04_4970235_3ee878a865207ff7882343149f7b2b92.jpg)
                          
                                [4] ******MAGNETIC PAPER CUTTER******(It costs RS.900)
 
-
-![](http://www2.fiskars.com/var/fiskars_amer/storage/images/frontpage2/products/crafting-and-sewing/paper-trimmers/portable-rotary-paper-trimmer-12/600599-14-eng-US/Portable-Rotary-Paper-Trimmer-12.jpg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTshQAEd17Wn3MmEyzLY73JcFvc_BJe8jeGYgP3KOLqpI1k9QMr3Q)
                               
                                [5] ******PORTABLE PAPER CUTTERS******(It costs Rs.400)
 
