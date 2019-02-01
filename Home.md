@@ -40,7 +40,7 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
 
 
 |Sl.NO| Components of parts used|Mechanism/working principle|Link for more information|
-|-----|-------------------|---------------|---------------------------|
+|-----|-----------------------|--------------------|---------------------------|
 | 1   | Stepper motor| Rotates the cylindrical object in steps |https://youtu.be/eyqwLiowZiU
 | 2   | Breadboard| Gives an easy circuiting way|https://youtu.be/k9jcHB9tWko
 | 3   | Ball bearing| Reduces friction,helps in rotation|https://youtu.be/RihQOUNsN9c
