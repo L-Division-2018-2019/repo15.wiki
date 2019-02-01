@@ -9,7 +9,7 @@
 
 ## Enquiry with the client
 Sl.no|Questions such as|Achievement
------|-----------------|-----------
+-----|---------------------|-----------------
 
 ### Client's major concerns
 Sl.no| Objective
