@@ -10,7 +10,8 @@
 ## Enquiry with the client
 Sl.no|Questions such as|Achievement
 -----|---------------------|-----------------
-
+1.||
+2.||
 
 
 ## Literature survey
@@ -19,6 +20,7 @@ Sl.no|Observations from Lit. survey|Requirements
 1.|Based on the size and weight of the machine|The paper cutting machine must be portable
 2.|based on the no.of paper it can cut|The machine should cut maximum of 5 paper at a time
 3.|Based on the cost of machine|The cost of the machine should not exceed 3000 Rs
+
 ### Client's major concerns
 Sl.no| Objective
 -----|----------
@@ -41,14 +43,18 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 3. Ease of usage
 4. Variety in design
 
-## Definition v.1.1
+## Definition version 1.1
+>Disign a paper cutting machine, which should be safe,easy to use,and should cut precisely
 
 ### constraints 
 * Time limit- 3 months from now
 * Budget limit- below Rs.3000
-* Size- must not occupy area more than 1 sq.ft.
+* weight should b=not exceed 2 kg
 * Battery- 12 Volts
+
 ## Definition v.1.2
+>Disign a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).
+
 
 ### Functions
 *  
@@ -56,6 +62,8 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 *
 
 ## Definition v.1.3
+>Disign a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).
+
 
 
 # Problem Definition
