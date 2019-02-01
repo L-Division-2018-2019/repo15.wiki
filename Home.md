@@ -88,18 +88,18 @@ Another Process is ****Lever Crank Mechanism****
 
 ![](http://img.weiku.com/IMG_1/0000/059/373Jumbo-Reel-Paper.jpg)
 
-                                 [1] ******INDUSTRIAL PAPER CUTTING MACHINE******(It costs around Rs.1,00,000)
+           [1] ******INDUSTRIAL PAPER CUTTING MACHINE******(It costs around Rs.1,00,000)
 
 
 
 ![](https://i.ytimg.com/vi/O6y3RNKD-5w/maxresdefault.jpg)
 
-                               [2] ******PAPER CUTTING MACHINE IN OFFICES******(It costs about Rs.95,000)
+          [2] ******PAPER CUTTING MACHINE IN OFFICES******(It costs about Rs.95,000)
 
 
 ![](https://rukminim1.flixcart.com/image/612/612/jmqmpow0/paper-cutter/t/4/u/guillotine-12-inch-a4-size-guillotine-paper-cutter-loggas-original-imaf9ht8qcfdkvty.jpeg?q=70)
 
-                               [3] ******GOLD LEAF A4 PAPER CUTTER******(It costs Rs.1000)
+          [3] ******GOLD LEAF A4 PAPER CUTTER******(It costs Rs.1000)
 
 ![](https://qa.pricenacdn.com/files/images/products/original/47/Full-Metal-Base-with-Magnetic-Paper-Guide-Sword-A4-Size-Paper-Cutter-Trimmer-OS-EQ010-04_4970235_3ee878a865207ff7882343149f7b2b92.jpg)
                          
