@@ -97,6 +97,7 @@ Another Process is ****Lever Crank Mechanism****
 
 
 ******CITATIONS******
+
 [1] (https://www.kitsguru.com/image/data/mechanical/LGME037/paper%20cutter.JPG)
 [2] https://en.wikipedia.org/wiki/Geneva_drive#Kinematics
 [3] (https://i.pinimg.com/originals/cb/3c/29/cb3c298fe911706d8de30b37e1c6b420.jpg)
