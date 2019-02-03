@@ -68,13 +68,16 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 
 
 ### Functions
-*  
-* 
-*
+* Holding of paper.
+* Scanning the data given.
+* Cutting the paper.
 
 ## Definition v.1.3
->Disign a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).
+>Disign a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given order.
 
 
 
 # Problem Definition
+>Disign a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given order.
+
+
