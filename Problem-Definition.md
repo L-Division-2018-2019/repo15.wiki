@@ -6,6 +6,7 @@
 * **Users**- Artists, Interior designers,manufactures.
 
 ### Need statement by the client
+A startup industry in KLE Tech park is interested in showcasing a miniature version of there new sheet metal punching/cutting machine. The miniature machine will cut paper instead of sheet metal to show the working of the machine. 
 
 ## Enquiry with the client
 Sl.no|Questions such as|Achievement
