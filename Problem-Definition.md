@@ -11,8 +11,18 @@ A startup industry in KLE Tech park is interested in showcasing a miniature vers
 ## Enquiry with the client
 Sl.no|Questions such as|Achievement
 -----|---------------------|-----------------
-1.||
-2.||
+1.|In what shape must the machine cut the papers?|objective
+2.| Who will be using the device? |''
+3.| Should the device be portable? |''
+4.| What kind of designs should it be able to cut?|''
+5.| What quality of design you expect ?|''
+6.| What is the budget? | Constraints
+7.| What should the size of the paper cutting machine be?|''
+8.| What must it's battery backup be?|''
+9.| What is the expected date for the installation of the machine?|''
+10.| What other functions you expect to be included?|Functions
+11.|What must be the basic functioning of the device?|''
+12.| How should the paper be placed for designing?|''
 
 
 ## Literature survey
