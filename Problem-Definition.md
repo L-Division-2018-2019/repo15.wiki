@@ -55,7 +55,7 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 4. Variety in design
 
 ## Definition version 1.1
->Disign a paper cutting machine, which should be safe,easy to use,and should cut precisely
+>Design a paper cutting machine, which should be safe,easy to use,and should cut precisely
 
 ### constraints 
 * Time limit- 3 months from now
@@ -64,7 +64,7 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 * Battery- 12 Volts
 
 ## Definition v.1.2
->Disign a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).
+>Design a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).
 
 
 ### Functions
@@ -73,11 +73,11 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 * Cutting the paper.
 
 ## Definition v.1.3
->Disign a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given order.
+>Design a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given order.
 
 
 
 # Problem Definition
->Disign a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given order.
+>**Design a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given order.**
 
 
