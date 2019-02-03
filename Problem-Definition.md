@@ -1,7 +1,7 @@
 # Problem Definition
 ## Introduction
 * **Need statement**- Paper Cutting Machine.
-* **Designers**- Shashidhar Y M(1238) Aishwarya B K(1247) Aditya G T(1245) Rajat 
+* **Designers**- Shashidhar Y M(1238) Aishwarya B K(1247) Aditya G T(1245) Rajat k(1266)
 * **Client**- Sushma V
 * **Users**- Artists, Interior designers,manufactures.
 
