@@ -13,11 +13,18 @@ Different types of paper cutting machines are as follows:
 6. Form Cutters
 
 * The main components that are needed for our project are as follows:
-1.![](http://www.circuitbasics.com/wp-content/uploads/2016/06/How-to-Make-a-Custom-PCB-PCB-Final-Image.jpg) 
+1.
+![](http://www.circuitbasics.com/wp-content/uploads/2016/06/How-to-Make-a-Custom-PCB-PCB-Final-Image.jpg) 
+Fig.1 PCB   
 **PCB** :A Printed Circuit Board(PCB) mechanically supports and electrically connects electronic components.
 A basic PCB consists of flat sheet of insulating material,a layer of copper foil,circuit tracks and pads for connections. 
- 2. **Acrylic sheet**: It is a transparent thermoplastic often used in sheet form as a light weight or shatter-resistant alternative to glass. 
+
+2.
+![](https://5.imimg.com/data5/BH/IS/MY-10005187/acrylic-sheet-500x500.jpg)
+ **Acrylic sheet**: It is a transparent thermoplastic often used in sheet form as a light weight or shatter-resistant alternative to glass. 
+
 3. **PVC Foam Sheet**: It is a light weight, compressed foam board used extensively in the display and exhibition industry. The material is generally used in short term print or as backing board to exhibition.
+
 4. **Arduino board**:It is an open source electronic platform based on easy to use hard ware and software and are able to read inputs-light on a sensor a finger on a button and turn it into a output, activating a motor, turning on an LED publishing something online,and by sending a set of instructions to the micro controller on the board, so basically it works an a c programming language and its process.(www.arduino.cc/en/guide)
 5. **Motor with slider**:The motor we use here is with a slider which when connected to electric source which will help to cut the paper when given commend in a specific order.
 6. **Blade**:which plays a major role in cutting the paper.
