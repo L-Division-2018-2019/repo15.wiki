@@ -11,18 +11,18 @@ A startup industry in KLE Tech park is interested in showcasing a miniature vers
 ## Enquiry with the client
 Sl.no|Questions such as|Achievement
 -----|---------------------|-----------------
-1.|In what shape must the machine cut the papers?|objective
-2.| Who will be using the device? |''
-3.| Should the device be portable? |''
-4.| What kind of designs should it be able to cut?|''
-5.| What quality of design you expect ?|''
+1.|In what shape must the machine cut the papers?|Objective
+2.| Who will be using the device? |Objective
+3.| Should the device be portable? |Objective
+4.| What kind of designs should it be able to cut?|Objective
+5.| What quality of design you expect ?|Objective
 6.| What is the budget? | Constraints
-7.| What should the size of the paper cutting machine be?|''
-8.| What must it's battery backup be?|''
-9.| What is the expected date for the installation of the machine?|''
+7.| What should the size of the paper cutting machine be?|Constraints
+8.| What must it's battery backup be?|Constraints
+9.| What is the expected date for the installation of the machine?|Constraints
 10.| What other functions you expect to be included?|Functions
-11.|What must be the basic functioning of the device?|''
-12.| How should the paper be placed for designing?|''
+11.|What must be the basic functioning of the device?|Functions
+12.| How should the paper be placed for designing?|Functions
 
 
 ## Literature survey
@@ -55,7 +55,7 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 4. Variety in design
 
 ## Definition version 1.1
->Design a paper cutting machine, which should be safe,easy to use,and should cut precisely
+>Design a paper cutting machine, which should be safe,easy to use,and should cut in straight line 
 
 ### constraints 
 * Time limit- 3 months from now
@@ -64,20 +64,20 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 * Battery- 12 Volts
 
 ## Definition v.1.2
->Design a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg, i.e it should be portable and use a battery of 12 volts .
+>Design a paper cutting machine, which should be safe,easy to use,and should cut in straight line .cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg, i.e it should be portable and use a battery of 12 volts .
 
 
 ### Functions
 * Holding of paper.
 * Scanning the data given.
 * Cutting the paper.
-
+ 
 ## Definition v.1.3
->Design a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given order.
+>Design a paper cutting machine, which should be safe,easy to use,and should cut in straight line .cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given order.
 
 
 
 # Problem Definition
->**Design a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg, i.e it should be portable and use a battery of 12 volts.This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given order.**
+>**Design a paper cutting machine, which should be safe,easy to use,and should cut in straight line .cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg, i.e it should be portable and use a battery of 12 volts.This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given order.**
 
 
