@@ -36,10 +36,8 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
 6. **Blade**:which plays a major role in cutting the paper.
 7. **Roller**:the type of roller which will set the paper in a correct position for further purpose 
                                         table[1]
-
-*                                  * * TABLE 1 INFORMATION COLLECTED BY VARIOUS SOURCES**
-
-
+                    
+                  Table 1 Information collected By various sources
 |Sl.NO| Components of parts used|Mechanism/working principle|Link for more information|
 |-----|-----------------------|--------------------|---------------------------|
 | 1   | Stepper motor| Rotates the cylindrical object in steps |https://youtu.be/eyqwLiowZiU
@@ -52,7 +50,7 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
 
 * Nowadays, there is a lot of competition in the Market. So there is need of developing a new method or process for effective manufacturing.That process should fulfill the requirement about accuracy Productivity.
 One such process is ****Geneva Mechanism****
-![1](https://www.kitsguru.com/image/data/mechanical/LGME037/paper%20cutter.JPG)
+[1]https://nevonprojects.com/wp-content/uploads/2017/05/automatic-paper-cutter-geneva-wheel-project.jpg
         ****GENEVA MECHANISM****
 The Geneva drive is a gear mechanism that translates a continuous rotation movement into intermittent rotary motion.The Geneva drive is also called a "Maltese cross mechanism" due to the visual resemblance when the rotating wheel has four spokes, since they can be made small, and are able to withstand substantial mechanical stress.[2]
 
