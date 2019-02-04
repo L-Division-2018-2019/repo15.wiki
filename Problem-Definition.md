@@ -60,11 +60,11 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 ### constraints 
 * Time limit- 3 months from now
 * Budget limit- below Rs.3000
-* weight should b=not exceed 2 kg
+* weight should not exceed 2 kg
 * Battery- 12 Volts
 
 ## Definition v.1.2
->Design a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).
+>Design a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg, i.e it should be portable and use a battery of 12 volts .
 
 
 ### Functions
@@ -78,6 +78,6 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 
 
 # Problem Definition
->**Design a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg (i.e it should be portable).This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given order.**
+>**Design a paper cutting machine, which should be safe,easy to use,and should cut precisely.cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 2 kg, i.e it should be portable and use a battery of 12 volts.This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given order.**
 
 
