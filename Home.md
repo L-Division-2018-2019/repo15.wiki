@@ -50,7 +50,7 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
 
 * Nowadays, there is a lot of competition in the Market. So there is need of developing a new method or process for effective manufacturing.That process should fulfill the requirement about accuracy Productivity.
 One such process is ****Geneva Mechanism****
-[1]https://nevonprojects.com/wp-content/uploads/2017/05/automatic-paper-cutter-geneva-wheel-project.jpg
+[1]![](https://nevonprojects.com/wp-content/uploads/2017/05/automatic-paper-cutter-geneva-wheel-project.jpg)
         ****GENEVA MECHANISM****
 The Geneva drive is a gear mechanism that translates a continuous rotation movement into intermittent rotary motion.The Geneva drive is also called a "Maltese cross mechanism" due to the visual resemblance when the rotating wheel has four spokes, since they can be made small, and are able to withstand substantial mechanical stress.[2]
 
