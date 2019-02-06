@@ -13,8 +13,8 @@ A startup industry in KLE Tech park is interested in showcasing a miniature vers
        <tr>
            <th>sl.no</th>    
            <th>Ouestions such as</th>
-           <th>answers</th>
-           <th>this question helps the designer to</th>
+           <th>Answers</th>
+           <th>this Question helps the designer to</th>
        </tr>
      <tr>
           <td>1</td>
