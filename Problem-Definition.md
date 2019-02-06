@@ -45,7 +45,7 @@ A startup industry in KLE Tech park is interested in showcasing a miniature vers
    <tr>
         <td>6</td>
         <td>What should the dimensions of the paper cutting machine be?</td>
-        <td>35cm*25cm-35cm</td>
+        <td>35cm*25cm*35cm</td>
         <td>identify constraints</td>
    <tr>
         <td>7</td>
