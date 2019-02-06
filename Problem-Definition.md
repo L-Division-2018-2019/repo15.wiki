@@ -119,7 +119,7 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 * Cutting the paper.
  
 ## Definition v.1.3
->Design a paper cutting machine which is user friendly and affordable.It must also cut the paper in given geometric design. Cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 4 kg, i.e it should be portable I.e by using a battery  .This machine must hold papers properly and scan the data given by the user.After reading the data it must cut the papers in the given order.
+>Design a paper cutting machine which is user friendly and affordable.It must also cut the paper in given geometric design. Cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 4 kg, i.e it should be portable I.e by using a battery  .This machine must hold papers properly and read the data given by the user.After reading the data it must cut the papers in the given order.
 
 
 # Problem Definition
