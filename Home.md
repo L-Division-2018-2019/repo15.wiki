@@ -1,8 +1,10 @@
 # PAPER CUTTING MACHINE
 ## DESIGN PROCESS
 ### GATHERING PERTINENT INFORMATION
+# INTRODUCTION
 * Our aim is to design the miniature version of the automatic paper cutting machine. We gathered information through you-tube videos and google.
 * The paper cutting machine is a recent development in the industrial world. The difficulty of making a successful machine of this kind to meet the new demands for accuracy,speed,convenience and safety, has been overcome gradually in recent years and there are now several machines quite efficient and adequate to meet these demands of the modern manufacture.
+# EXISTING SOLUTIONS FOR THE NEED STATEMENT
 Most paper cutters come equipped with a finger guard to prevent users from accidentally cutting themselves or severing a digit while using the apparatus.
 Different types of paper cutting machines are as follows:
 1. Rotary Paper Cutters
@@ -11,32 +13,32 @@ Different types of paper cutting machines are as follows:
 4. Hydraulic Paper Cutters
 5. Corner Cutters
 6. Form Cutters
-
+# COMPONENTS
 * The main components that are needed for our project are as follows:
 1.
 ![](http://www.circuitbasics.com/wp-content/uploads/2016/06/How-to-Make-a-Custom-PCB-PCB-Final-Image.jpg) 
 
-Fig.1 PCB   
+             Fig.1 PCB   
 **PCB** :A Printed Circuit Board(PCB) mechanically supports and electrically connects electronic components.
 A basic PCB consists of flat sheet of insulating material,a layer of copper foil,circuit tracks and pads for connections. 
 
 2.
 ![](https://5.imimg.com/data5/BH/IS/MY-10005187/acrylic-sheet-500x500.jpg)
 
-Fig.2 Acralic shhet
+             Fig.2 Acralic shhet
 
 **Acrylic sheet**: It is a transparent thermoplastic often used in sheet form as a light weight or shatter-resistant alternative to glass. 
 
 3.
 ![](https://3.imimg.com/data3/FC/XY/MY-4155913/pvc-foam-board-500x500.jpg)
-Fig.3 PVC Foam Sheet                                                 
+             Fig.3 PVC Foam Sheet                                                 
 
 **PVC Foam Sheet**: It is a light weight, compressed foam board used extensively in the display and exhibition industry. The material is generally used in short term print or as backing board to exhibition.
 
 4.
 ![](https://cdn.sparkfun.com//assets/parts/6/4/3/3/11061-01.jpg)
 
-Fig.4 Arduino board
+             Fig.4 Arduino board
  **Arduino board**:It is an open source electronic platform based on easy to use hard ware and software and are able to read inputs-light on a sensor a finger on a button and turn it into a output, activating a motor, turning on an LED publishing something online,and by sending a set of instructions to the micro controller on the board, so basically it works an a c programming language and its process.(www.arduino.cc/en/guide)
 
 5. **Motor with slider**:The motor we use here is with a slider which when connected to electric source which will help to cut the paper when given commend in a specific order.
