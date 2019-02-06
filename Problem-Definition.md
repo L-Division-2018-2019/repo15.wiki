@@ -19,13 +19,13 @@ A startup industry in KLE Tech park is interested in showcasing a miniature vers
      <tr>
           <td>1</td>
           <td>In what shape must the machine cut the papers?</td>
-          <td>it must cut in geometric shapes</td>
+          <td>It must cut in linear shape</td>
           <td>Establish client's objectives</td>
     </tr>
     <tr>
         <td>2</td>
         <td>Where will the device be used?</td>
-        <td>used in small scale paper industries</td>
+        <td>Used in offices,colleges etc</td>
         <td>establish client's objective</td>
     <tr>
         <td>3</td>
@@ -34,8 +34,8 @@ A startup industry in KLE Tech park is interested in showcasing a miniature vers
         <td>establish client's objective</td>
     <tr>
         <td>4</td>
-        <td>What kind of designs should it be able to cut?</td>
-        <td>it should be able to cut geometric designs</td>
+        <td>What kind of papers should it be able to cut?</td>
+        <td>it should be able to cut A4,A3,A5 papers etc</td>
         <td>establish client's objective</td>
     <tr>
         <td>5</td>
@@ -101,16 +101,14 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 4. Geometric designs
 
 ## Definition version 1.1
->Design a paper cutting machine which is user friendly and affordable.It must also cut the paper in given geometric design.
+>Design a paper cutting machine which is user friendly and cuts the paper in a linear manner.
 
 ### constraints 
 * Budget limit- below Rs.3000
 * weight should not exceed 4 kg
-* Battery
 
 ## Definition v.1.2
->Design a paper cutting machine which is user friendly and affordable.It must also cut the paper in given geometric design. Cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 4 kg, i.e it should be portable I.e by using a battery  .
-
+>Design a paper cutting machine which is user friendly and  cuts the paper in linear manner. Cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 4 kg, i.e it should be portable.
 
 ### Functions
 * Holding of paper.
@@ -119,10 +117,8 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 * Cutting the paper.
  
 ## Definition v.1.3
->Design a paper cutting machine which is user friendly and affordable.It must also cut the paper in given geometric design. Cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 4 kg, i.e it should be portable I.e by using a battery  .This machine must hold papers properly and read the data given by the user.After reading the data it must cut the papers in the given order.
+>Design a paper cutting machine which is user friendly and  cuts the paper in a linear manner. Cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 4 kg, i.e it should be portable .This machine must hold papers properly and read the data given by the user.After reading the data it must cut the papers in the given order.
 
 
 # Problem Definition
->**Design a paper cutting machine, which should be safe,easy to use,and should cut in straight line .cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 4 kg, i.e it should be portable and use a battery.This machine must hold papers properly and read the data given by the user.After reading the data it must cut the papers in the given geometric shape.**
-
-
+>**Design a paper cutting machine which should be safe,easy to use,and should cut paper in a linear way .cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 4 kg, i.e it should be portable.This machine must hold papers properly and read the data given by the user.After reading the data it must cut the papers in the given order.**
