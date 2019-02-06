@@ -9,22 +9,67 @@
 A startup industry in KLE Tech park is interested in showcasing a miniature version of there new sheet metal punching/cutting machine. The miniature machine will cut paper instead of sheet metal to show the working of the machine. 
 
 ## Enquiry with the client
-Sl.no|Questions such as|Achievement
------|---------------------|-----------------
-1.|In what shape must the machine cut the papers?|Objective
-2.| Who will be using the device? |Objective
-3.| Should the device be portable? |Objective
-4.| What kind of designs should it be able to cut?|Objective
-5.| What quality of design you expect ?|Objective
-6.| What is the budget? | Constraints
-7.| What should the size of the paper cutting machine be?|Constraints
-8.| What must it's battery backup be?|Constraints
-9.| What is the expected date for the installation of the machine?|Constraints
-10.| What other functions you expect to be included?|Functions
-11.|What must be the basic functioning of the device?|Functions
-12.| How should the paper be placed for designing?|Functions
 <table>
-        
+       <tr>
+           <th>sl.no</th>    
+           <th>Ouestions such as</th>
+           <th>answers</th>
+           <th>this question helps the designer to</th>
+       </tr>
+     <tr>
+          <td>1</td>
+          <td>In what shape must the machine cut the papers?</td>
+          <td>it must cut in geometric shapes</td>
+          <td>Establish client's objectives</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Where will the device be used?</td>
+        <td>used in small scale paper industries</td>
+        <td>establish client's objective</td>
+    <tr>
+        <td>3</td>
+        <td>Should the device be portable?</td>
+        <td>yes it should be portable</td>
+        <td>establish client's objective</td>
+    <tr>
+        <td>4</td>
+        <td>What kind of designs should it be able to cut?</td>
+        <td>it should be able to cut geometric designs</td>
+        <td>establish client's objective</td>
+    <tr>
+        <td>5</td>
+        <td>What is the budget?</td>
+        <td>not exceeding rs3000</td>
+        <td>identify constraints</td>
+   <tr>
+        <td>6</td>
+        <td>What should the dimensions of the paper cutting machine be?</td>
+        <td>35cm*25cm-35cm</td>
+        <td>identify constraints</td>
+   <tr>
+        <td>7</td>
+        <td>what must be the weight of the machine</td>
+        <td>must not exceed 4kg</td>
+        <td>identify constraints</td>
+   <tr>
+        <td>8</td>
+        <td>What other functions you expect to be included?</td>
+        <td>	
+        <td>establish functions</td>
+  <tr>
+        <td>9</td>
+        <td>what is the basic function of the machine</td>
+        <td>basic function is to cut the paper</td>
+        <td>establish functions</td>
+  <tr>
+        <td>10</td>
+        <td>what are the the other features expected?</td>
+        <td>the machine should sense the paper sheets as soon as inserted by the user and if the paper exceeds the machine 
+            capacity it should beep an caution alarm</td>           
+        <td>establish functions</td>
+                   
+      
 
 
 ## Literature survey
