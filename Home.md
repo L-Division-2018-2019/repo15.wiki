@@ -56,20 +56,20 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
 | 5   | USB Cable| Used for connections|https://youtu.be/k7ts3ssKVdQ https://youtu.be/GMck43vslcU
 | 6   | Arduino IDE|...|...|https://youtu.be/nbD_V4QtNvY
 | 7   | toyserver|rotates continously when current is passed|www.learn.sparkfun.com
-
+# DIFFERENT MECHANISMS IN CONSTRUCTING A PAPER CUTTING MACHINE
 * Nowadays, there is a lot of competition in the Market. So there is need of developing a new method or process for effective manufacturing.That process should fulfill the requirement about accuracy Productivity.
-One such process is ****Geneva Mechanism****
+# 1.GENEVA MECHANISM
 [1]![](https://nevonprojects.com/wp-content/uploads/2017/05/automatic-paper-cutter-geneva-wheel-project.jpg)
         ****GENEVA MECHANISM****
-The Geneva drive is a gear mechanism that translates a continuous rotation movement into intermittent rotary motion.The Geneva drive is also called a "Maltese cross mechanism" due to the visual resemblance when the rotating wheel has four spokes, since they can be made small, and are able to withstand substantial mechanical stress.[2]
+The Geneva drive is a gear mechanism that translates a continuous rotation movement into intermittent rotary motion.The Geneva drive is also called a "Maltese cross mechanism" due to the visual resemblance when the rotating wheel has four spokes, since they can be made small, and are able to withstand substantial mechanical stress.[2]This mechanism needs motor, chain sprocket, roller, cutter and spring. Two rollers are mounted according to the required distance the belt is mounted on the rollers on which the paper is placed. One roller has fixed on to another roller connecting in geneva wheel.Cutter is fixed to the spring. Motor shaft connect to cutter wire, motor starts rotating upon down motion there by cutting the paper.
 
-Another Process is ****Lever Crank Mechanism****
 
+#  2.LEVER CRANK MECHANISM
 ![](https://nevonprojects.com/wp-content/uploads/2017/03/Automatic-Paper-Cutting-Using-Geneva-Mechanism.png)
+A crank is an arm attached at a right angle to a rotating shaft by which reciprocating motion is imparted to or received from the shaft. It is used to convert circular motion into reciprocating motion, or vice versa. The arm may be a bent portion of the shaft, or a separate arm or disk attached to it. Attached to the end of the crank by a pivot is a rod, usually called a connecting rod (conrod). The end of the rod attached to the crank moves in a circular motion, while the other end is usually constrained to move in a linear sliding motion.
+          
 
-            ****LEVER CRANK MECHANISM****
- The paper cutting is done by crank and lever mechanism. After cutting, the spring connected to the cutter will bring the cutter back to its original position. The main purpose of this machine is to reduce time for marking the papers. Hence, this machine is working fully based on timing.
-* OBSERVATIONS:
+# OBSERVATIONS AND COST ESTIMATION FOR THE EXISTING SOLUTION
 
 
 
