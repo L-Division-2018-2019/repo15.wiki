@@ -18,7 +18,7 @@ Different types of paper cutting machines are as follows:
 1.
 ![](http://www.circuitbasics.com/wp-content/uploads/2016/06/How-to-Make-a-Custom-PCB-PCB-Final-Image.jpg) 
 
-             Fig.1 PCB   
+            # FIG 1. PCB
 **PCB** :A Printed Circuit Board(PCB) mechanically supports and electrically connects electronic components.
 A basic PCB consists of flat sheet of insulating material,a layer of copper foil,circuit tracks and pads for connections. 
 
