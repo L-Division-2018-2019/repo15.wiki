@@ -83,7 +83,7 @@ Sl.no| Objective
 3.| Safety
 
 ## Pair wise comparison chart(PCC)
-Objectives|Ease of usage|Variety in design|Safety|Score
+Objectives|Ease of usage|Variety in design|effectivenessSafety|Score
 ----------|-------------|-----------|---------|--------------|-----
 **User Friendly**|****|0|0|1|1
 **geometric designs**|0|****|0|0|0
