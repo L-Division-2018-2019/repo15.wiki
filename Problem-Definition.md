@@ -123,6 +123,6 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 
 
 # Problem Definition
->**Design a paper cutting machine, which should be safe,easy to use,and should cut in straight line .cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 4 kg, i.e it should be portable and use a battery.This machine must hold papers properly and scan the data given by the user.After scanning the data it must cut the papers in the given geometric shape.**
+>**Design a paper cutting machine, which should be safe,easy to use,and should cut in straight line .cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 4 kg, i.e it should be portable and use a battery.This machine must hold papers properly and read the data given by the user.After scanning the data it must cut the papers in the given geometric shape.**
 
 
