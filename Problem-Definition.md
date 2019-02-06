@@ -87,7 +87,7 @@ Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 ----------|-------------|-----------|---------|--------------|-----
 **User Friendly**|****|0|0|1|1
 **geometric designs**|0|****|0|0|0
-**Safety**|1|1|1|****|3
+**Safety**|1|1|1|****|2
 
 ### Rank wise objective list
 1. Safety
