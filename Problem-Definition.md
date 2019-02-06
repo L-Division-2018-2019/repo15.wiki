@@ -3,7 +3,7 @@
 * **Need statement**- Paper Cutting Machine.
 * **Designers**- Shashidhar Y M(1238) Aishwarya B K(1247) Aditya G T(1245) Rajat k(1266)
 * **Client**- Sushma V
-* **Users**- Artists, Interior designers,manufactures.
+
 
 ### Need statement by the client
 A startup industry in KLE Tech park is interested in showcasing a miniature version of there new sheet metal punching/cutting machine. The miniature machine will cut paper instead of sheet metal to show the working of the machine. 
@@ -40,7 +40,7 @@ A startup industry in KLE Tech park is interested in showcasing a miniature vers
     <tr>
         <td>5</td>
         <td>What is the budget?</td>
-        <td>not exceeding rs3000</td>
+        <td>not exceeding Rs.3000</td>
         <td>identify constraints</td>
    <tr>
         <td>6</td>
