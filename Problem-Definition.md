@@ -72,7 +72,7 @@ A startup industry in KLE Tech park is interested in showcasing a miniature vers
 Sl.no|Observations from Lit. survey|Requirements
 -----|-----------------------------|------------
 1.|Based on the size and weight of the machine|The paper cutting machine must be portable
-2.|based on the no.of paper it can cut|The machine should cut maximum of 5 paper at a time
+2.|Based on the no.of paper it can cut|The machine should cut maximum of 5 papers at a time
 3.|Based on the cost of machine|The cost of the machine should not exceed Rs 3000
 
 ### Client's major concerns
@@ -85,7 +85,7 @@ Sl.no| Objective
 ## Pair wise comparison chart(PCC)
 Objectives|Ease of usage|Variety in design|Precision|Safety|Score
 ----------|-------------|-----------|---------|--------------|-----
-**Ease of usage**|****|0|0|1|1
+**User Friendly**|****|0|0|1|1
 **geometric designs**|0|****|0|0|0
 **Affordable**|1|0|****|1|2
 **Safety**|1|1|1|****|3
