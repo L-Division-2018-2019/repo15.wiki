@@ -31,7 +31,8 @@ A basic PCB consists of flat sheet of insulating material,a layer of copper foil
 
 3.
 ![](https://3.imimg.com/data3/FC/XY/MY-4155913/pvc-foam-board-500x500.jpg)
-             Fig.3 PVC Foam Sheet                                                 
+
+                          Fig.3 PVC Foam Sheet                                                 
 
 **PVC Foam Sheet**: It is a light weight, compressed foam board used extensively in the display and exhibition industry. The material is generally used in short term print or as backing board to exhibition.
 
