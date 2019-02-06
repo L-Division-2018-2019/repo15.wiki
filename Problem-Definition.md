@@ -23,6 +23,8 @@ Sl.no|Questions such as|Achievement
 10.| What other functions you expect to be included?|Functions
 11.|What must be the basic functioning of the device?|Functions
 12.| How should the paper be placed for designing?|Functions
+<table>
+        
 
 
 ## Literature survey
