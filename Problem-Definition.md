@@ -52,18 +52,14 @@ A startup industry in KLE Tech park is interested in showcasing a miniature vers
         <td>what must be the weight of the machine</td>
         <td>must not exceed 4kg</td>
         <td>identify constraints</td>
-   <tr>
-        <td>8</td>
-        <td>What other functions you expect to be included?</td>
-        <td>	
-        <td>establish functions</td>
+  
   <tr>
-        <td>9</td>
+        <td>8</td>
         <td>what is the basic function of the machine</td>
         <td>basic function is to cut the paper</td>
         <td>establish functions</td>
   <tr>
-        <td>10</td>
+        <td>9</td>
         <td>what are the the other features expected?</td>
         <td>the machine should sense the paper sheets as soon as inserted by the user and if the paper exceeds the machine 
             capacity it should beep an caution alarm</td>           
