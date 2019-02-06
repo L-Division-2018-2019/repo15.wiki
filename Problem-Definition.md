@@ -84,8 +84,7 @@ Sl.no| Objective
 -----|----------
 1.| Ease of usage
 2.| Variety in designs
-3.| Precision
-4.| Safety
+3.| Safety
 
 ## Pair wise comparison chart(PCC)
 Objectives|Ease of usage|Variety in design|Precision|Safety|Score
