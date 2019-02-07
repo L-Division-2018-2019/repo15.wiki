@@ -92,7 +92,7 @@ Objectives|Ease of usage|Variety in design|Effectiveness|Safety|Score
 ### Rank wise objective list
 1. Safety
 2. Ease of usage
-3. geometric designs.
+3. Variety of designs.
 
 ## Definition version 1.1
 >Design a paper cutting machine which is user friendly and can cut the paper in a linear way.
