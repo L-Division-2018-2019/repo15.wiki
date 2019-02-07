@@ -30,7 +30,7 @@ A startup industry in KLE Tech park is interested in showcasing a miniature vers
     <tr>
         <td>3</td>
         <td>Should the device be portable?</td>
-        <td>yes it should be portable.</td>
+        <td>Yes, it should be portable.</td>
         <td>establish client's objective</td>
     <tr>
         <td>4</td>
@@ -107,12 +107,12 @@ Objectives|Ease of usage|Variety in design|Effectiveness|Safety|Score
 ### Functions
 * Holding of paper.
 * Read the data given.
-* Read the given geometric shape.
+* Beep if it exceeds the capacity.
 * Cutting the paper.
  
 ## Definition v.1.3
->Design a paper cutting machine which is user friendly and can cut the paper in the required geometric design. Cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 4 kg, i.e it should be portable .This machine must hold papers properly and read the data given by the user.After reading the data it must cut the papers in the given order.
+>Design a paper cutting machine which is user friendly and can cut the paper in the required geometric design. Cost of the machine should not exceed 3000 Rs and weight of the machine should not exceed 4 kg, i.e it should be portable .This machine must hold papers properly and read the data given by the user.After reading the data it must cut the papers in the given order .If it exceeds the capacity of the machine then make a cautious alarm.
 
 
 # Problem Definition
->**Design a paper cutting machine which should be safe,easy to use,and should cut paper in the required geometric design   and cost of the machine should not exceed 3000 Rs.The  weight of the machine should not exceed 4 kg, i.e it should be portable.This machine must hold papers properly and read the data given by the user.After reading the data it must cut the papers in the given order.**
+>**Design a paper cutting machine which should be safe,easy to use,and should cut paper in the required geometric design   and cost of the machine should not exceed 3000 Rs.The  weight of the machine should not exceed 4 kg, i.e it should be portable.This machine must hold papers properly and read the data given by the user.After reading the data it must cut the papers in the given order.If it exceeds the capacity of the machine then make a cautious alarm.**
