@@ -19,50 +19,50 @@ A startup industry in KLE Tech park is interested in showcasing a miniature vers
      <tr>
           <td>1</td>
           <td>In what shape must the machine cut the papers?</td>
-          <td>It must cut in linear shape</td>
+          <td>It must cut in selected geometric shape.</td>
           <td>Establish client's objectives</td>
     </tr>
     <tr>
         <td>2</td>
         <td>Where will the device be used?</td>
-        <td>Used in offices,colleges etc</td>
+        <td>Used in offices,colleges etc.</td>
         <td>establish client's objective</td>
     <tr>
         <td>3</td>
         <td>Should the device be portable?</td>
-        <td>yes it should be portable</td>
+        <td>yes it should be portable.</td>
         <td>establish client's objective</td>
     <tr>
         <td>4</td>
         <td>What kind of papers should it be able to cut?</td>
-        <td>it should be able to cut A4,A3,A5 papers etc</td>
+        <td>It should be able to cut A4,A3,A5 papers etc.</td>
         <td>establish client's objective</td>
     <tr>
         <td>5</td>
         <td>What is the budget?</td>
-        <td>not exceeding Rs.3000</td>
+        <td>Not exceeding Rs.3000.</td>
         <td>identify constraints</td>
    <tr>
         <td>6</td>
         <td>What should the dimensions of the paper cutting machine be?</td>
-        <td>35cm*25cm*35cm</td>
+        <td>35cm*25cm*35cm.</td>
         <td>identify constraints</td>
    <tr>
         <td>7</td>
         <td>what must be the weight of the machine</td>
-        <td>must not exceed 4kg</td>
+        <td>Must not exceed 4kg.</td>
         <td>identify constraints</td>
   
   <tr>
         <td>8</td>
         <td>what is the basic function of the machine</td>
-        <td>basic function is to cut the paper</td>
+        <td>Basic function is to cut the paper.</td>
         <td>establish functions</td>
   <tr>
         <td>9</td>
         <td>what are the the other features expected?</td>
-        <td>the machine should sense the paper sheets as soon as inserted by the user and if the paper exceeds the machine 
-            capacity it should beep an caution alarm</td>           
+        <td>The machine should sense the paper sheets as soon as inserted by the user and if the paper exceeds the machine 
+            capacity it should beep an caution alarm.</td>           
         <td>establish functions</td>
                    
       
@@ -92,7 +92,7 @@ Objectives|Ease of usage|Variety in design|Effectiveness|Safety|Score
 ### Rank wise objective list
 1. Safety
 2. Ease of usage
-3. Geometric designs
+3. geometric designs.
 
 ## Definition version 1.1
 >Design a paper cutting machine which is user friendly and can cut the paper in a required geometric design.
@@ -106,8 +106,8 @@ Objectives|Ease of usage|Variety in design|Effectiveness|Safety|Score
 
 ### Functions
 * Holding of paper.
-* read the data given.
-*
+* Read the data given.
+* Read the given geometric shape.
 * Cutting the paper.
  
 ## Definition v.1.3
