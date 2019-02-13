@@ -23,6 +23,8 @@ Task 2.3: List the functions of the system shown in the video
 
  
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to the user)
+![screenshot 9](https://user-images.githubusercontent.com/46924041/52703033-48eef180-2f32-11e9-8d88-02ceced51b88.png)
+
 
 
 
