@@ -22,6 +22,8 @@ Task 2.3: List the functions of the system shown in the video
 
 ![screenshot 13](https://user-images.githubusercontent.com/46924041/52706237-bb170480-2f39-11e9-830f-fd4c1734534d.png)
 ![screenshot 15](https://user-images.githubusercontent.com/46924041/52706755-01209800-2f3b-11e9-8a8b-9a4f697d3550.png)
+![screenshot 18](https://user-images.githubusercontent.com/46924041/52707443-8f494e00-2f3c-11e9-937f-f04e84517c49.png)
+
 
 
 
