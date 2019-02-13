@@ -5,7 +5,7 @@
 
 **Problem definition:** Design a paper cutting machine which should be safe, easy to use, and should cut papers in a linear manner and cost of the machine should not exceed Rs.3000. the weight of the machine should not exceed  4kg, that is it should be portable .This machine must hold papers properly and read the data given by the user. After reading the data it must cut the papers in the given order .If it exceeds the capacity of the machine then make a cautious alarm.
 
-** 2.2:Input, Output and representation of black box model.**
+**2.2 Input, Output and Black Box Representation of the system**
 ![](![screenshot 19](https://user-images.githubusercontent.com/46924041/52716574-e4448e80-2f53-11e9-9876-b71d2342477d.png))
 
 
