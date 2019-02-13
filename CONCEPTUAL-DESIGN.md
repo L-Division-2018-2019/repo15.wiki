@@ -28,6 +28,8 @@ FU
 
  
 ### Glass Box Representation
+![screenshot 22](https://user-images.githubusercontent.com/46924041/52719237-12c56800-2f5a-11e9-8e7f-c976ba027a1c.png)
+
 
 
 ![screenshot 11](https://user-images.githubusercontent.com/46924041/52705499-e4369580-2f37-11e9-960b-2b8cc5f77920.png)
