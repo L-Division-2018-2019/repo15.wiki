@@ -36,7 +36,7 @@ FU
 ### Morphological Chart
 ![screenshot 23](https://user-images.githubusercontent.com/46924041/52719510-9ed78f80-2f5a-11e9-980a-f9c0aa77d3e5.png)
 
-![capture](https://user-images.githubusercontent.com/46924041/52726006-23300f80-2f67-11e9-9e75-31bab75a400e.png)
+1.![capture](https://user-images.githubusercontent.com/46924041/52726006-23300f80-2f67-11e9-9e75-31bab75a400e.png)
 
 
 
