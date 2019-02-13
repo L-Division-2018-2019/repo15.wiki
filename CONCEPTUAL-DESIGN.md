@@ -14,7 +14,9 @@
 2. Accept the input data given by the user
 3. Display the message
 4. cut the papers
+
 **User Interaction-System Behaviour Table**
+
 **LOADING**
 ![screenshot 13](https://user-images.githubusercontent.com/46924041/52706237-bb170480-2f39-11e9-830f-fd4c1734534d.png)
 **USER INPUT**
