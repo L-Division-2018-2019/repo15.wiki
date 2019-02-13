@@ -12,6 +12,7 @@ Electrical energy	Sound energy
 
 
 
+
  
 Task 2.3: List the functions of the system shown in the video
 1.Holding of paper
