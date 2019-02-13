@@ -19,6 +19,11 @@ Task 2.3: List the functions of the system shown in the video
 2.Accept the input data given by the user
 3.Display the message
 4.cut the papers
+
+![screenshot 13](https://user-images.githubusercontent.com/46924041/52706237-bb170480-2f39-11e9-830f-fd4c1734534d.png)
+
+
+
 ![](![screenshot 7](https://user-images.githubusercontent.com/46924041/52701759-cf560400-2f2f-11e9-87d7-9dec59f78d2e.png))
 
  
