@@ -27,8 +27,7 @@ FU
 ![screenshot 7](https://user-images.githubusercontent.com/46924041/52701759-cf560400-2f2f-11e9-87d7-9dec59f78d2e.png))
 
  
-2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to the user)
-![screenshot 9](https://user-images.githubusercontent.com/46924041/52703033-48eef180-2f32-11e9-8d88-02ceced51b88.png)
+### Glass Box Representation
 
 
 ![screenshot 11](https://user-images.githubusercontent.com/46924041/52705499-e4369580-2f37-11e9-960b-2b8cc5f77920.png)
