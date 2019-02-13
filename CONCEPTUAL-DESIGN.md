@@ -23,8 +23,8 @@
 ![screenshot 18](https://user-images.githubusercontent.com/46924041/52707443-8f494e00-2f3c-11e9-937f-f04e84517c49.png)
 FU
 
-**Functional Tree**
-![](![screenshot 7](https://user-images.githubusercontent.com/46924041/52701759-cf560400-2f2f-11e9-87d7-9dec59f78d2e.png))
+                   ****Functional Tree****
+![screenshot 7](https://user-images.githubusercontent.com/46924041/52701759-cf560400-2f2f-11e9-87d7-9dec59f78d2e.png))
 
  
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to the user)
