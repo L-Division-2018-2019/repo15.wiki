@@ -18,6 +18,7 @@ Task 2.3: List the functions of the system shown in the video
 2.Accept the input data given by the user
 3.Display the message
 4.cut the papers
+![](![screenshot 7](https://user-images.githubusercontent.com/46924041/52701759-cf560400-2f2f-11e9-87d7-9dec59f78d2e.png))
 
  
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to the user)
