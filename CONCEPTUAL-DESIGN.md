@@ -1,31 +1,29 @@
 # CONCEPTUAL DESIGN
 
-**2.1 FORMULATING THE PROBLEM DEFINITION**
+**FORMULATING THE PROBLEM DEFINITION**
 
 **Problem definition:** Design a paper cutting machine which should be safe, easy to use, and should cut papers in a linear manner and cost of the machine should not exceed Rs.3000. the weight of the machine should not exceed  4kg, that is it should be portable .This machine must hold papers properly and read the data given by the user. After reading the data it must cut the papers in the given order .If it exceeds the capacity of the machine then make a cautious alarm.
 
-**2.2 Input, Output and Black Box Representation of the system**
+**Input, Output and Black Box Representation of the system**
 ![](![screenshot 19](https://user-images.githubusercontent.com/46924041/52716574-e4448e80-2f53-11e9-9876-b71d2342477d.png))
 
 
  
-**2.3 List of functions of our project**
+**List of functions of our project**
 1. Holding of paper
 2. Accept the input data given by the user
 3. Display the message
 4. cut the papers
-
+**User Interaction-System Behaviour Table**
 **LOADING**
 ![screenshot 13](https://user-images.githubusercontent.com/46924041/52706237-bb170480-2f39-11e9-830f-fd4c1734534d.png)
 **USER INPUT**
 ![screenshot 15](https://user-images.githubusercontent.com/46924041/52706755-01209800-2f3b-11e9-8a8b-9a4f697d3550.png)
 **DISPATCHING PAPER**
 ![screenshot 18](https://user-images.githubusercontent.com/46924041/52707443-8f494e00-2f3c-11e9-937f-f04e84517c49.png)
+FU
 
-
-
-
-
+**Functional Tree**
 ![](![screenshot 7](https://user-images.githubusercontent.com/46924041/52701759-cf560400-2f2f-11e9-87d7-9dec59f78d2e.png))
 
  
