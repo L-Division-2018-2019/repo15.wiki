@@ -16,6 +16,8 @@
 4. cut the papers
 
 **User Interaction-System Behaviour Table**
+![screenshot 27](https://user-images.githubusercontent.com/46924041/52763674-9f5f3d00-2fd1-11e9-8f88-0f5e26f80c4e.png)
+
 
 
 ### Representation of functional tree
