@@ -22,6 +22,9 @@
 
 ![screenshot 29](https://user-images.githubusercontent.com/46924041/52763728-d9304380-2fd1-11e9-97cf-fe814fd58221.png)
 
+![screenshot 34](https://user-images.githubusercontent.com/46924041/52763970-d7b34b00-2fd2-11e9-92b8-e125053c340c.png)
+
+
 
 ### Representation of functional tree
 ![screenshot 33](https://user-images.githubusercontent.com/46924041/52763880-6a071f00-2fd2-11e9-9444-ac2c32eb8966.png)
