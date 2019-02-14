@@ -6,6 +6,8 @@
 
 **Input, Output and Black Box Representation of the system**
 ![](![screenshot 19](https://user-images.githubusercontent.com/46924041/52716574-e4448e80-2f53-11e9-9876-b71d2342477d.png))
+![screenshot 29](https://user-images.githubusercontent.com/46924041/52763728-d9304380-2fd1-11e9-97cf-fe814fd58221.png)
+
 
 
  
