@@ -12,7 +12,7 @@
 
  
 **List of functions of our project**
-1. Holding of paper
+1. Insertion of paper
 2. Accept the input data given by the user
 3. Display the message
 4. cut the papers
