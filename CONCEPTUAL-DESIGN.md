@@ -25,6 +25,8 @@
 
 
 ### Representation of functional tree
+![screenshot 36](https://user-images.githubusercontent.com/46924041/52764051-50b2a280-2fd3-11e9-9f42-118af8dfdd72.png)
+
 
  
 ### Glass Box Representation
