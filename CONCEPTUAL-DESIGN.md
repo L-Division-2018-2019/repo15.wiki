@@ -6,9 +6,6 @@
 
 **Input, Output and Black Box Representation of the system**
 ![screenshot 51](https://user-images.githubusercontent.com/46924041/52876737-ebfb6300-310c-11e9-8c6b-d2d2cab6f592.png)
-
-
-
  
 **List of functions of our project**
 1. Insertion of paper
@@ -21,22 +18,14 @@
 
 ![screenshot 34](https://user-images.githubusercontent.com/46924041/52763970-d7b34b00-2fd2-11e9-92b8-e125053c340c.png)
 
-
-
 ### Representation of functional tree
 ![screenshot 36](https://user-images.githubusercontent.com/46924041/52764051-50b2a280-2fd3-11e9-9f42-118af8dfdd72.png)
-
-
  
 ### Glass Box Representation
 ![screenshot 53](https://user-images.githubusercontent.com/46924041/52877003-a9865600-310d-11e9-8eb4-4e23545ecee5.png)
 
-
-
-
 ### Morphological Chart
-
-
+![screenshot 57](https://user-images.githubusercontent.com/46924041/52880886-0981fa00-3118-11e9-81ba-e89718425403.png)
 
 ### PARTS USED IN DESIGN 1:
 1.  Proximity Sensors
