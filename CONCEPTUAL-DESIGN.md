@@ -35,7 +35,7 @@
 
 
 ### Morphological Chart
-![screenshot 55](https://user-images.githubusercontent.com/46924041/52880441-d8ed9080-3116-11e9-9b66-0a653a706e96.png)
+
 
 
 ### PARTS USED IN DESIGN 1:
