@@ -5,6 +5,7 @@
 **Problem definition:** Design a paper cutting machine which should be safe, easy to use, and should cut papers in a linear manner and cost of the machine should not exceed Rs.3000. the weight of the machine should not exceed  4kg, that is it should be portable .This machine must hold papers properly and read the data given by the user. After reading the data it must cut the papers in the given order .If it exceeds the capacity of the machine then make a cautious alarm.
 
 **Input, Output and Black Box Representation of the system**
+![screenshot 51](https://user-images.githubusercontent.com/46924041/52876737-ebfb6300-310c-11e9-8c6b-d2d2cab6f592.png)
 
 
 
@@ -39,6 +40,7 @@
 3.
 4.                                 
 ![screenshot 46](https://user-images.githubusercontent.com/46924041/52874537-b6537b80-3106-11e9-92c1-f21e252b2cee.png)
+                                         FIGURE 1
                                
 ### PARTS USED IN DESIGN 2:
 1. Proximity Sensors
@@ -49,13 +51,14 @@
                                           FIGURE 2
 ### PARTS USED IN DESIGN 3:
 ![whatsapp image 2019-02-13 at 8 35 12 pm](https://user-images.githubusercontent.com/46924041/52763452-a0dc3580-2fd0-11e9-8f0e-7ade8ed00e5d.jpeg)
+                                          FIGURE 3
 ### PARTS USED IN DESIGN 4:
 1. IR sensors
 2. Aurdino
 3. Electric Cutters
 4. Motor With slider
 ![screenshot 48](https://user-images.githubusercontent.com/46924041/52875097-5362e400-3108-11e9-947f-7f63e3265f43.png)
-
+                                          FIGURE 4
 
 
 
