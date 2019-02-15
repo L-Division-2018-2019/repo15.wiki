@@ -36,18 +36,25 @@
 ### Morphological Chart
 ![screenshot 41](https://user-images.githubusercontent.com/46924041/52848954-da8e6880-30c4-11e9-8446-d469081d55cf.png)
 ### PARTS USED IN DESIGN 1:
-                                    
+1.  
+2.
+3.
+4.                                 
 ![whatsapp image 2019-02-13 at 3 40 08 pm](https://user-images.githubusercontent.com/46924041/52757748-a3339500-2fba-11e9-9a14-4e77cb594d6f.jpeg)
                                
 ### PARTS USED IN DESIGN 2:
-1. IR Sensors
+1. Proximity Sensors
 2. Aurdino
-3. Motor with slider
+3. Slider
 4. Rollers
 ![whatsapp image 2019-02-13 at 8 39 47 pm](https://user-images.githubusercontent.com/46924041/52763414-6f636a00-2fd0-11e9-883e-1fb012391422.jpeg)
 ### PARTS USED IN DESIGN 3:
 ![whatsapp image 2019-02-13 at 8 35 12 pm](https://user-images.githubusercontent.com/46924041/52763452-a0dc3580-2fd0-11e9-8f0e-7ade8ed00e5d.jpeg)
 ### PARTS USED IN DESIGN 4:
+1. IR sensors
+2. Aurdino
+3. Electric Cutters
+4. Motor With slider
 ![whatsapp image 2019-02-13 at 8 42 14 pm](https://user-images.githubusercontent.com/46924041/52763496-cec17a00-2fd0-11e9-9157-c95147dd56a3.jpeg)
 
 
