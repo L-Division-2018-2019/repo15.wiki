@@ -40,7 +40,7 @@
 2.
 3.
 4.                                 
-
+![screenshot 46](https://user-images.githubusercontent.com/46924041/52874537-b6537b80-3106-11e9-92c1-f21e252b2cee.png)
                                
 ### PARTS USED IN DESIGN 2:
 1. Proximity Sensors
