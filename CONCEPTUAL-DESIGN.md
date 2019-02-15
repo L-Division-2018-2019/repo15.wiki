@@ -35,19 +35,21 @@
 
 
 ### Morphological Chart
+![screenshot 55](https://user-images.githubusercontent.com/46924041/52880441-d8ed9080-3116-11e9-9b66-0a653a706e96.png)
+
 
 ### PARTS USED IN DESIGN 1:
-1.  
-2.
-3.
-4.                                 
+1.  Proximity Sensors
+2.  Stepper and Servo Motors
+3.  Hot wire cutter
+4.  Rollers                              
 ![screenshot 46](https://user-images.githubusercontent.com/46924041/52874537-b6537b80-3106-11e9-92c1-f21e252b2cee.png)
                                          FIGURE 1
                                
 ### PARTS USED IN DESIGN 2:
-1. Proximity Sensors
-2. Aurdino
-3. Slider
+1. IR Sensors
+2. DC Motor
+3. Electric Paper Cutters
 4. Rollers
 ![screenshot 44](https://user-images.githubusercontent.com/46924041/52872097-7e493a00-3100-11e9-8ef1-40599604d527.png)
                                           FIGURE 2
@@ -56,8 +58,8 @@
                                           FIGURE 3
 ### PARTS USED IN DESIGN 4:
 1. IR sensors
-2. Aurdino
-3. Electric Cutters
+2. Stepper Motor
+3. Rotary Trimmers
 4. Motor With slider
 ![screenshot 48](https://user-images.githubusercontent.com/46924041/52875097-5362e400-3108-11e9-947f-7f63e3265f43.png)
                                           FIGURE 4
