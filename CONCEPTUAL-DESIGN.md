@@ -34,6 +34,8 @@
 
 
 ### Morphological Chart
+![screenshot 41](https://user-images.githubusercontent.com/46924041/52848954-da8e6880-30c4-11e9-8446-d469081d55cf.png)
+
 
                                    
 ![whatsapp image 2019-02-13 at 3 40 08 pm](https://user-images.githubusercontent.com/46924041/52757748-a3339500-2fba-11e9-9a14-4e77cb594d6f.jpeg)
