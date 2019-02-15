@@ -48,7 +48,7 @@
 3. Slider
 4. Rollers
 ![screenshot 44](https://user-images.githubusercontent.com/46924041/52872097-7e493a00-3100-11e9-8ef1-40599604d527.png)
-                                                             **** FIGURE****
+                                          FIGURE 2
 ### PARTS USED IN DESIGN 3:
 ![whatsapp image 2019-02-13 at 8 35 12 pm](https://user-images.githubusercontent.com/46924041/52763452-a0dc3580-2fd0-11e9-8f0e-7ade8ed00e5d.jpeg)
 ### PARTS USED IN DESIGN 4:
