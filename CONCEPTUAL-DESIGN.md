@@ -56,7 +56,6 @@
 2. Aurdino
 3. Electric Cutters
 4. Motor With slider
-![whatsapp image 2019-02-13 at 8 42 14 pm](https://user-images.githubusercontent.com/46924041/52763496-cec17a00-2fd0-11e9-9157-c95147dd56a3.jpeg)
 
 
 
