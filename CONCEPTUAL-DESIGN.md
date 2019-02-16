@@ -48,6 +48,7 @@
 2. Mobile Controller
 3. Rotary Trimmers
 4. Belt
+![whatsapp image 2019-02-15 at 11 08 01 pm](https://user-images.githubusercontent.com/46924041/52896000-9f4c7200-3176-11e9-84f9-7edc67244e85.jpeg)
 
                                           
                                                FIG 3
