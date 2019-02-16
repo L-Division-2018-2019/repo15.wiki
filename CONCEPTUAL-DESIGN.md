@@ -33,7 +33,8 @@
 3.  Hot wire cutter
 4.  Rollers                              
 ![screenshot 46](https://user-images.githubusercontent.com/46924041/52874537-b6537b80-3106-11e9-92c1-f21e252b2cee.png)
-                                         FIGURE 1
+                                               
+                                               FIG 1
                                
 ### PARTS USED IN DESIGN 2:
 1. IR Sensors
@@ -42,17 +43,19 @@
 4. Rollers
 ![screenshot 44](https://user-images.githubusercontent.com/46924041/52872097-7e493a00-3100-11e9-8ef1-40599604d527.png)
                                                                            
-                                               FIGURE 2
+                                               FIG 2
 ### PARTS USED IN DESIGN 3:
 ![whatsapp image 2019-02-13 at 8 35 12 pm](https://user-images.githubusercontent.com/46924041/52763452-a0dc3580-2fd0-11e9-8f0e-7ade8ed00e5d.jpeg)
-                                          FIGURE 3
+                                          
+                                               FIG 3
 ### PARTS USED IN DESIGN 4:
 1. IR sensors
 2. Stepper Motor
 3. Rotary Trimmers
 4. Motor With slider
+![whatsapp image 2019-02-15 at 10 27 05 pm](https://user-images.githubusercontent.com/46924041/52895667-76c27900-3172-11e9-9adb-01c26b84dd2d.jpeg)
 
-                                          FIGURE 4
+                                               FIG 4
 
 
 
