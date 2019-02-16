@@ -25,7 +25,7 @@
 ![screenshot 53](https://user-images.githubusercontent.com/46924041/52877003-a9865600-310d-11e9-8eb4-4e23545ecee5.png)
 
 ### Morphological Chart
-![screenshot 57](https://user-images.githubusercontent.com/46924041/52880886-0981fa00-3118-11e9-81ba-e89718425403.png)
+![screenshot 58](https://user-images.githubusercontent.com/46924041/52895978-6d3b1000-3176-11e9-8fb1-3ccb39d75bc5.png)
 
 ### PARTS USED IN DESIGN 1:
 1.  IR Sensors
