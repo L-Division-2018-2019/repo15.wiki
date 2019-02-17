@@ -6,6 +6,8 @@
 ![screenshot 67](https://user-images.githubusercontent.com/46924041/52913372-6265a580-3272-11e9-992e-d6abd87fce54.png)
  ### Clustering of sub-function and functions into subsystem in glass box/function tree
 ![whatsapp image 2019-02-17 at 8 10 25 am](https://user-images.githubusercontent.com/46924041/52915791-f5133e00-328c-11e9-94ab-b8365d349e56.jpeg)
+![screenshot 75](https://user-images.githubusercontent.com/46924041/52916253-dcf1ed80-3291-11e9-83d3-943d5cd815a9.png)
+
 
 
 
