@@ -30,7 +30,10 @@
 
 ### PARTS USED IN DESIGN 1:
 1. IR sensors
-2. 
+2. Aurdino
+3. Rotary Trimmers
+4. Rollers
+![screenshot 48](https://user-images.githubusercontent.com/46924041/53624980-bea3c000-3bb6-11e9-8945-52115a59ac29.png)
           
                                                FIG 1
                                
@@ -53,8 +56,8 @@
                                                FIG 3
 ### PARTS USED IN DESIGN 4:
 1. IR Sensors
-2. 
-3. 
+2. Aurdino
+3. Motor With Slider
 4. Rollers
 ![screenshot 46](https://user-images.githubusercontent.com/46924041/53624467-41c41680-3bb5-11e9-9dc2-65f0efde5935.png)
 
