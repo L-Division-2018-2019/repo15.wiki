@@ -29,6 +29,8 @@
 
 
 ### PARTS USED IN DESIGN 1:
+1. IR sensors
+2. 
           
                                                FIG 1
                                
@@ -50,6 +52,11 @@
                                           
                                                FIG 3
 ### PARTS USED IN DESIGN 4:
+1. IR Sensors
+2. 
+3. 
+4. Rollers
+![screenshot 46](https://user-images.githubusercontent.com/46924041/53624467-41c41680-3bb5-11e9-9dc2-65f0efde5935.png)
 
                                                FIG 4
 
