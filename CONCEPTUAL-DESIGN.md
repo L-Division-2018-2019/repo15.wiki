@@ -57,7 +57,7 @@
 ### PARTS USED IN DESIGN 4:
 1. IR Sensors
 2. Aurdino
-3. Motor With Slider
+3. Hot Wire Cutter
 4. Rollers
 ![screenshot 46](https://user-images.githubusercontent.com/46924041/53624467-41c41680-3bb5-11e9-9dc2-65f0efde5935.png)
 
