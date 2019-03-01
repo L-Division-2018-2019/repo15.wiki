@@ -29,12 +29,7 @@
 
 
 ### PARTS USED IN DESIGN 1:
-1.  IR Sensors
-2.  Remote Controller
-3.  Hot wire cutter
-4.  Slider                            
-![screenshot 46](https://user-images.githubusercontent.com/46924041/52874537-b6537b80-3106-11e9-92c1-f21e252b2cee.png)
-                                               
+          
                                                FIG 1
                                
 ### PARTS USED IN DESIGN 2:
@@ -55,11 +50,6 @@
                                           
                                                FIG 3
 ### PARTS USED IN DESIGN 4:
-1. IR sensors
-2. Aurdino
-3. Rotary Trimmers
-4. Motor With slider
-![whatsapp image 2019-02-15 at 10 27 05 pm](https://user-images.githubusercontent.com/46924041/52895667-76c27900-3172-11e9-9adb-01c26b84dd2d.jpeg)
 
                                                FIG 4
 
