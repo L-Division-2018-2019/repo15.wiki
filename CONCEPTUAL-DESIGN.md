@@ -33,8 +33,8 @@
 2. Aurdino
 3. Rotary Trimmers
 4. Rollers
-![screenshot 48](https://user-images.githubusercontent.com/46924041/53624980-bea3c000-3bb6-11e9-8945-52115a59ac29.png)
-          
+![whatsapp image 2019-03-03 at 2 46 28 am 1](https://user-images.githubusercontent.com/46924041/53695057-c8baef80-3d6b-11e9-83d6-f6be02a016c7.jpeg)
+
                                                FIG 1
                                
 ### PARTS USED IN DESIGN 2:
