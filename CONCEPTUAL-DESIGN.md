@@ -59,7 +59,8 @@
 2. Aurdino
 3. Hot Wire Cutter
 4. Rollers
-![screenshot 46](https://user-images.githubusercontent.com/46924041/53624467-41c41680-3bb5-11e9-9dc2-65f0efde5935.png)
+![whatsapp image 2019-03-03 at 2 46 28 am](https://user-images.githubusercontent.com/46924041/53695086-2d764a00-3d6c-11e9-9799-8a123cbedb82.jpeg)
+
 
                                                FIG 4
 
