@@ -6,6 +6,8 @@
 
 ### STEPPER MOTOR :
 ## CIRCUIT DIAGRAM:SERVO MOTOR
+![shashi](https://user-images.githubusercontent.com/46973399/54086067-69606f00-436b-11e9-8acc-564e1de57689.PNG)
+
 
 
 
