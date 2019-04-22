@@ -7,3 +7,6 @@
                          
                                                      FIG 2
 # BOM OF FULL SYSTEM
+![WhatsApp Image 2019-04-22 at 3 53 46 AM](https://user-images.githubusercontent.com/46924041/56497558-e3c7f700-64b2-11e9-8721-c9fa659fb206.jpeg)
+
+                                                     FIG 3
