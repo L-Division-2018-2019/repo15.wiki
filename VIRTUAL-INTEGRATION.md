@@ -6,3 +6,4 @@
 ![WhatsApp Image 2019-04-22 at 2 51 24 AM](https://user-images.githubusercontent.com/46924041/56495191-d4907b80-64a9-11e9-9533-9b02fa035378.jpeg)
                          
                                                      FIG 2
+# BOM OF FULL SYSTEM
